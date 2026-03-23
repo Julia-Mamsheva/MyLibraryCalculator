@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <PackageId>JuliaMamsheva.Calculator</PackageId>   
+        <Version>1.0.0</Version>                      
+        <Authors>MKudryash</Authors>
+        <Description>Calculator library demo for CI/CD</Description>
+    </PropertyGroup>
+
+</Project>

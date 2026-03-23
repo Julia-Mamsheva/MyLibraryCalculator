@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyLibraryForStudent", "MyLibraryForStudent\MyLibraryForStudent.csproj", "{D796AF73-6AFD-4E7B-9065-90C5D644C223}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D796AF73-6AFD-4E7B-9065-90C5D644C223}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D796AF73-6AFD-4E7B-9065-90C5D644C223}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D796AF73-6AFD-4E7B-9065-90C5D644C223}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D796AF73-6AFD-4E7B-9065-90C5D644C223}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
